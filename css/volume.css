@@ -1,0 +1,26 @@
+/* Small, responsive controls. Existing layout and playback styles stay intact. */
+.volume-control{display:inline-flex;align-items:center;justify-content:center;gap:5px;white-space:nowrap;font-size:11px;color:#e8f1fb;font-weight:500;min-width:0;cursor:pointer;line-height:1.25}
+.volume-control .volume-icon{font-size:15px;line-height:1}
+.volume-control #volume{width:58px;min-width:44px;margin:0;cursor:pointer;touch-action:pan-y}
+.volume-control #volumeValue{font-size:11px;min-width:29px;text-align:right;font-variant-numeric:tabular-nums}
+.controls{flex-wrap:wrap;justify-content:center;gap:8px}
+.player .control{flex-wrap:wrap;justify-content:center}
+@media(max-width:440px){
+  .volume-control .volume-name{display:none}
+  .volume-control #volume{width:54px}
+  .controls,.player{gap:6px}
+  .controls #seek,.player #seek{width:70px}
+  .controls button,.player button{padding:8px 12px}
+  .scene{max-height:calc(100vh - 190px)}
+  .film{max-height:calc(100vh - 205px)}
+}
+
+/* Fit the entire winter card inside the iframe, including the status label. */
+body:has(.scene) main{padding:4px 0}
+body:has(.scene) .content{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:0;max-height:100%;gap:0}
+body:has(.scene) .scene{flex:0 1 auto;width:min(100%,calc((100vh - 207px)*1.5));max-height:calc(100vh - 207px);aspect-ratio:3/2}
+body:has(.scene) .eyebrow,body:has(.scene) h1,body:has(.scene) .player,body:has(.scene) progress,body:has(.scene) .hint{flex-shrink:0}
+body:has(.scene) .hint{margin:6px auto 4px;line-height:1.25}
+@media(max-width:440px){
+  body:has(.scene) .scene{width:min(100%,calc((100vh - 220px)*1.5));max-height:calc(100vh - 220px)}
+}

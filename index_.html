@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="영상과 디자인을 만듭니다. Selected 포트폴리오.">
+<title>Selected | 영상과 디자인</title>
+<link href="css/styles.css" rel="stylesheet">
+<link href="css/selected.css" rel="stylesheet">
+</head>
+<body id="page-top">
+<nav class="navbar navbar-dark fixed-top" id="mainNav" aria-label="주 메뉴">
+ <div class="container selected-nav">
+  <a class="selected-brand" href="#page-top">Selected</a>
+  <div class="selected-links">
+   <a href="#portfolio">포트폴리오</a><button type="button" id="infoButton">정보</button><button type="button" id="contactButton">연락처</button>
+  </div>
+ </div>
+</nav>
+<header class="masthead" id="portfolio">
+ <a class="channel-badge tiktok-badge" href="https://www.tiktok.com/@kokoro10041" target="_blank" rel="noopener noreferrer"><img src="assets/img/history-mystery-tiktok.png" alt="History &amp; Mystery TV TikTok"></a>
+ <a class="channel-badge youtube-badge" href="https://www.youtube.com/@Historystories1004" target="_blank" rel="noopener noreferrer"><img src="assets/img/history-mystery-youtube.png" alt="History &amp; Mystery TV YouTube"></a>
+ <div class="selected-stage">
+  <div class="selected-works" role="group" aria-label="작품 선택" id="workList"></div>
+  <iframe id="workFrame" title="크리스마스 음악 시각화" src="works/christmas.html" allow="autoplay" loading="eager"></iframe>
+ </div>
+</header>
+<footer class="selected-footer">
+ <span>© Selected · 영상과 디자인</span>
+ <a href="https://www.tiktok.com/@kokoro10041" target="_blank" rel="noopener noreferrer">TikTok</a>
+ <a href="https://www.youtube.com/@Historystories1004" target="_blank" rel="noopener noreferrer">YouTube</a>
+ <button type="button" id="footerEmail">humiomasuda@gmail.com</button>
+</footer>
+<dialog id="infoDialog"><button class="dialog-close" aria-label="닫기" type="button">×</button><h2>Selected</h2><p>영상 편집 · 디자인 · 음악 시각화</p><p>History &amp; Mystery TV</p><p>음악: AI 제작 · ElevenLabs Music</p><button class="dialog-contact" type="button">이메일 복사</button></dialog>
+<div id="copyStatus" role="status" aria-live="polite" hidden>복사되었습니다</div>
+<script src="works/selected.js"></script>
+</body>
+</html>

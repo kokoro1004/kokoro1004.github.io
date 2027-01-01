@@ -1,0 +1,8 @@
+(()=>{
+
+const open=document.getElementById('hsOpen'),pair=document.getElementById('hsPair'),bar=document.getElementById('hsBar');let observer;
+function show(){pair.hidden=false;bar.hidden=false;open.setAttribute('aria-expanded','true');if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches){pair.classList.add('animate');const items=pair.querySelectorAll('.rise,.left,.right,.softzoom');items.forEach(e=>e.classList.add('pending'));observer?.disconnect();observer=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.remove('pending');observer.unobserve(e.target)}})},{threshold:.13,rootMargin:'0px 0px -16px 0px'});items.forEach(e=>observer.observe(e));}bar.scrollIntoView({behavior:'smooth',block:'start'});}
+open.onclick=show;document.getElementById('hsClose').onclick=()=>{observer?.disconnect();pair.hidden=true;bar.hidden=true;open.setAttribute('aria-expanded','false');open.scrollIntoView({behavior:'smooth',block:'center'});open.focus({preventScroll:true});};
+
+})();
+;(()=>{const v=document.getElementById('hsReel'),pair=document.getElementById('hsPair'),panel=document.getElementById('panel-product');if(!v)return;v.addEventListener('play',()=>window.umami?.track?.('product-01-reel-play'));if('MutationObserver'in window){const observer=new MutationObserver(()=>{if(pair?.hidden||panel?.hidden||(panel&&getComputedStyle(panel).display==='none'))v.pause()});for(const el of [pair,panel])if(el)observer.observe(el,{attributes:true,attributeFilter:['hidden','class','style']})}document.addEventListener('visibilitychange',()=>{if(document.hidden)v.pause()});})();

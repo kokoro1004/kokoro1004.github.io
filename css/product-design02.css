@@ -1,0 +1,136 @@
+@font-face{font-family:Pretendard;src:url('../assets/fonts/PretendardVariable.woff2') format('woff2');font-weight:45 920;font-display:swap}
+.obc-scope .top{padding:20px 32px;display:flex;align-items:center;justify-content:space-between;gap:18px;border-bottom:1px solid #141f2333;background:#f6f3ec}
+.obc-scope .brand{font-size:43px;font-weight:900;letter-spacing:-.095em;line-height:.9}
+.obc-scope .brand small{display:block;font-size:10px;font-weight:600;letter-spacing:.19em;margin-top:9px}
+.obc-scope .edition{font-size:11px;letter-spacing:.10em;text-align:right;line-height:1.5}
+.obc-scope .hero{position:relative;isolation:isolate;background:#18222e;color:white}
+.obc-scope .hero-grid{display:grid;grid-template-columns:1fr 1fr}
+.obc-scope .hero-grid button{padding:0;border:0;position:relative;background:transparent;color:white;cursor:pointer;overflow:hidden;aspect-ratio:4/5}
+.obc-scope .hero-grid img{width:100%;height:100%;object-fit:cover;object-position:center;display:block;transition:transform .85s cubic-bezier(.2,.8,.2,1)}
+.obc-scope .hero-grid button:hover img{transform:scale(1.045)}
+.obc-scope .hero-grid button:after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,#07111dcc,transparent 55%);pointer-events:none}
+.obc-scope .hero-tag{position:absolute;bottom:22px;left:24px;text-align:left;z-index:2}
+.obc-scope .hero-tag b{display:block;font-size:clamp(24px,4vw,49px);line-height:1;letter-spacing:-.03em}
+.obc-scope .hero-tag span{font-size:13px;letter-spacing:.2em}
+.obc-scope .campaign{padding:35px 30px 44px;display:flex;justify-content:space-between;gap:20px;align-items:center;background:#e7e1d4;color:#1d282b}
+.obc-scope .campaign strong{font-size:clamp(32px,5.8vw,72px);line-height:.98;letter-spacing:-.069em;font-weight:820}
+.obc-scope .campaign p{max-width:280px;font-size:18px;line-height:1.5;word-break:keep-all}
+.obc-scope .index{padding:12px 30px;background:#202d2e;color:#e5e7df;display:flex;justify-content:space-between;gap:15px;font-size:12px;font-weight:600;letter-spacing:.15em}
+.obc-scope .collection{scroll-margin-top:20px}
+.obc-scope .women{background:#f8f4e9}
+.obc-scope .men{background:#14212c;color:#ebf0f4}
+.obc-scope .product-intro{display:grid;grid-template-columns:.85fr 1.15fr;align-items:stretch;min-height:0}
+.obc-scope .men .product-intro{grid-template-columns:1.15fr .85fr}
+.obc-scope .copy{padding:clamp(22px,4vw,56px);align-self:center;min-width:0}
+.obc-scope .copy .eyebrow{font-weight:700;font-size:13px;letter-spacing:.18em;color:#71886a}
+.obc-scope .men .copy .eyebrow{color:#8cb6d1}
+.obc-scope .copy h2{font-size:clamp(37px,6vw,78px);line-height:.98;letter-spacing:-.07em;margin:14px 0 20px}
+.obc-scope .copy p{font-size:clamp(16px,2vw,23px);line-height:1.5;word-break:keep-all;max-width:27ch}
+.obc-scope .copy .chip{display:inline-block;font-weight:650;font-size:12px;text-transform:uppercase;letter-spacing:.11em;border:1px solid currentColor;border-radius:999px;padding:8px 12px}
+.obc-scope .photo{display:block;min-width:0;width:100%;object-fit:cover}
+.obc-scope .product-intro .photo{height:100%;min-height:320px;max-height:570px;object-position:center}
+.obc-scope .fullphoto{position:relative;overflow:hidden}
+.obc-scope .fullphoto img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.obc-scope .full-caption{position:absolute;inset:auto 0 0;background:linear-gradient(transparent,#0b1825aa);color:white;padding:70px 30px 25px;font-size:clamp(20px,4vw,46px);font-weight:700;text-shadow:0 1px 6px #0008;letter-spacing:-.045em}
+.obc-scope .route{display:grid;grid-template-columns:1fr .82fr;align-items:center;gap:0}
+.obc-scope .men .route{grid-template-columns:.82fr 1fr}
+.obc-scope .route img{height:100%;min-height:290px;aspect-ratio:5/4;object-fit:cover}
+.obc-scope .route-copy{padding:clamp(22px,3.5vw,50px)}
+.obc-scope .route-copy small{color:#788262;font-weight:700;letter-spacing:.12em;font-size:12px}
+.obc-scope .men .route-copy small{color:#89bddb}
+.obc-scope .route-copy h3{font-size:clamp(27px,4vw,48px);line-height:1.14;letter-spacing:-.045em;margin:13px 0}
+.obc-scope .route-copy p{font-size:17px;line-height:1.65;word-break:keep-all}
+.obc-scope .swatches{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.obc-scope .swatches span{display:flex;align-items:center;gap:6px;font-size:12px;font-weight:650}
+.obc-scope .swatches i{width:28px;height:28px;border-radius:50%;display:inline-block;border:1px solid #8888}
+.obc-scope .keyline{padding:25px 30px;text-align:center;font-size:clamp(18px,3vw,32px);font-weight:750;letter-spacing:.08em;background:#d7ddcc;color:#273e33}
+.obc-scope .men .keyline{background:#223c50;color:#e2eef7}
+.obc-scope .spec{padding:28px 32px;display:flex;justify-content:space-between;gap:15px;border-top:1px solid #86919a55;flex-wrap:wrap;font-size:14px;line-height:1.6}
+.obc-scope .spec strong{font-size:16px}
+.obc-scope .disclosure{background:#0d1a23;color:#d8e4ee;text-align:center;padding:24px 18px;font-size:12px;line-height:1.7}
+.obc-scope .disclosure strong{display:block;color:#fff;font-size:16px}
+.obc-scope .disclosure details{margin-top:10px}
+.obc-scope .disclosure pre{white-space:pre-wrap;overflow-wrap:anywhere;text-align:left}
+.obc-scope .rev{opacity:1;transform:none}
+.obc-scope .motion .waiting{opacity:0;transform:translateY(32px)}
+.obc-scope .motion .waiting.left{transform:translateX(-55px)}
+.obc-scope .motion .waiting.right{transform:translateX(55px)}
+.obc-scope .motion .waiting.zoom{transform:scale(.95)}
+.obc-scope .motion .rev{transition:opacity .72s ease,transform .88s cubic-bezier(.15,.8,.25,1)}
+@media(max-width:680px){.obc-scope .top{padding:18px}
+.obc-scope .brand{font-size:35px}
+.obc-scope .brand small{font-size:9px}
+.obc-scope .hero-grid button{aspect-ratio:3/4}
+.obc-scope .hero-tag{left:12px;bottom:12px}
+.obc-scope .hero-tag span{font-size:10px;letter-spacing:.04em}
+.obc-scope .campaign{padding:26px 18px;display:block}
+.obc-scope .campaign p{max-width:none;font-size:15px;margin-bottom:0}
+.obc-scope .index{padding:10px 14px;font-size:10px;letter-spacing:.07em}
+.obc-scope .product-intro,.obc-scope .men .product-intro,.obc-scope .route,.obc-scope .men .route{grid-template-columns:1fr}
+.obc-scope .product-intro .photo{min-height:0;max-height:none;aspect-ratio:16/10;order:-1}
+.obc-scope .route img{aspect-ratio:16/10;height:auto;min-height:0;order:-1}
+.obc-scope .copy,.obc-scope .route-copy{padding:24px 20px}
+.obc-scope .copy h2{font-size:48px}
+.obc-scope .full-caption{padding:30px 15px 14px}
+.obc-scope .spec{padding:22px 20px}
+.obc-scope .keyline{padding:18px 12px}
+.obc-scope .disclosure{font-size:11px}}
+@media(prefers-reduced-motion:reduce){.obc-scope .motion .waiting{opacity:1!important;transform:none!important}
+.obc-scope .motion .rev{transition:none!important}
+.obc-scope .hero-grid img{transition:none!important}}
+.obc-scope .obc-entry{max-width:800px;margin:24px auto;padding:0 12px}
+.obc-scope .obc-entry button{display:block;width:100%;aspect-ratio:16/9;border:0;position:relative;overflow:hidden;isolation:isolate;background:#26313a;color:#fff;border-radius:9px;padding:0;cursor:pointer}
+.obc-scope .obc-side{position:absolute;inset:0;display:block;overflow:hidden}
+.obc-scope .obc-side img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .65s ease}
+.obc-scope .obc-ivory{clip-path:polygon(0 0,78.125% 0,21.875% 100%,0 100%)}
+.obc-scope .obc-navy{clip-path:polygon(78.125% 0,100% 0,100% 100%,21.875% 100%)}
+.obc-scope .obc-ivory img{width:78%;object-position:40% 58%;left:0;position:absolute}
+.obc-scope .obc-navy img{width:78%;object-position:60% 58%;right:0;position:absolute}
+.obc-scope .obc-divider{position:absolute;left:50%;top:50%;height:150%;width:4px;transform:translate(-50%,-50%) rotate(45deg);background:#fff;box-shadow:0 0 12px #c4c9d2;pointer-events:none}
+.obc-scope .obc-label{position:absolute;left:0;right:0;bottom:0;padding:28px 15px 14px;text-align:center;background:linear-gradient(transparent,#101820ba);text-shadow:0 2px 7px #000;color:#fff;pointer-events:none}
+.obc-scope .obc-label b{display:block;font-size:clamp(27px,5vw,46px);letter-spacing:-.04em}
+.obc-scope .obc-label small{display:block;font-size:13px}
+.obc-scope .obc-entry button:focus-visible{outline:3px solid #748fa3;outline-offset:4px}
+.obc-scope #obcClose{position:fixed;right:clamp(14px,3vw,40px);bottom:max(18px,env(safe-area-inset-bottom));z-index:50;border:1px solid #acc7df;background:#182d40;color:#fff;border-radius:999px;padding:12px 19px;min-height:44px;font-size:14px;cursor:pointer;box-shadow:0 5px 20px #0008}
+@media(hover:hover) and (pointer:fine){.obc-scope .obc-entry button:hover .obc-ivory img{transform:scale(1.035) translateX(-1%)}
+.obc-scope .obc-entry button:hover .obc-navy img{transform:scale(1.035) translateX(1%)}}
+@media(prefers-reduced-motion:reduce){.obc-scope .obc-side img{transform:none!important;transition:none!important}}
+.obc-scope{font-family:Pretendard,system-ui,sans-serif;min-width:0}
+.obc-scope .obc-content{max-width:1180px;width:100%;margin:auto;background:#f6f3ec;color:#171b1d;overflow:hidden;border-radius:10px}
+.obc-scope .obc-entry{margin:0;padding:0;max-width:none}
+.obc-scope .obc-entry button{border-radius:10px 10px 0 0}
+.obc-scope .obc-entry .obc-label b{font-size:clamp(22px,3vw,34px)}
+.obc-scope .obc-entry .obc-label small{font-size:11px}
+.obc-scope .obc-caption{padding:14px 12px;color:#dfedfa;line-height:1.6}
+.obc-scope .obc-caption small{display:block;color:#98c8e6;font-size:11px}
+.obc-scope .obc-caption strong{display:block;font-size:16px}
+.obc-scope .obc-caption span{font-size:12px;color:#a6bcd1}
+.obc-scope.obc-project{border:1px solid #477d9b85;background:#132235;border-radius:12px;overflow:hidden;min-width:0}
+#obcDetails{margin-top:22px;scroll-margin-top:90px}
+.obc-scope #obcClose{z-index:1050}
+.obc-scope .collection{scroll-margin-top:90px}
+.obc-scope .product-intro .copy h2,.obc-scope .route-copy h3{font-family:Pretendard,system-ui,sans-serif}
+@media(max-width:767px){.obc-scope.obc-project{grid-column:1/-1}.obc-scope .obc-entry .obc-label b{font-size:28px}}
+
+/* OBC scroll reveals: visual emphasis without changing layout or colors. */
+.obc-scope.obc-scroll-on .rev{transition:opacity .65s ease,transform .8s cubic-bezier(.2,.77,.2,1),clip-path .9s cubic-bezier(.2,.77,.2,1);opacity:1;transform:none}
+.obc-scope.obc-scroll-on .rev.obc-wait{opacity:0;transform:translateY(23px)}
+.obc-scope.obc-scroll-on .rev.left.obc-wait{transform:translateX(-33px)}
+.obc-scope.obc-scroll-on .rev.right.obc-wait{transform:translateX(33px)}
+.obc-scope.obc-scroll-on .rev.zoom.obc-wait{transform:scale(.965) translateY(14px);clip-path:inset(4% 0 4% 0)}
+.obc-scope.obc-scroll-on .rev.zoom{clip-path:inset(0)}
+.obc-scope.obc-scroll-on .photo.rev.left.obc-wait{clip-path:inset(0 16% 0 0)}
+.obc-scope.obc-scroll-on .photo.rev.right.obc-wait{clip-path:inset(0 0 0 16%)}
+.obc-scope.obc-scroll-on .photo.rev{clip-path:inset(0)}
+.obc-scope .product-intro,.obc-scope .route{overflow:hidden}
+@media(max-width:680px){.obc-scope.obc-scroll-on .rev.left.obc-wait{transform:translateX(-22px)}.obc-scope.obc-scroll-on .rev.right.obc-wait{transform:translateX(22px)}}
+@media(prefers-reduced-motion:reduce){.obc-scope.obc-scroll-on .rev,.obc-scope.obc-scroll-on .rev.obc-wait{opacity:1!important;transform:none!important;clip-path:none!important;transition:none!important}}
+
+.obc-scope .obc-reel{display:grid;grid-template-columns:minmax(0,1fr) minmax(230px,400px);gap:clamp(20px,5vw,50px);align-items:center;padding:clamp(22px,4vw,42px);background:#172b40;color:#f2f0e7;border-radius:10px;margin:16px 0;min-width:0}
+.obc-scope .obc-reel-copy span{color:#c4d3a6;font-size:13px;font-weight:700;letter-spacing:.15em}
+.obc-scope .obc-reel-copy h3{font-size:clamp(30px,4.5vw,48px);line-height:1.18;letter-spacing:-.05em;margin:10px 0 15px}
+.obc-scope .obc-reel-copy p{font-size:17px;line-height:1.65;margin:0 0 16px}
+.obc-scope .obc-reel-copy small{color:#d1ddde;display:block;font-size:14px;line-height:1.7;overflow-wrap:anywhere}
+.obc-scope .obc-reel-player{width:100%;max-width:400px;aspect-ratio:9/16;justify-self:center;background:#111f2f;border-radius:8px;overflow:hidden}
+.obc-scope .obc-reel-player video{display:block;width:100%;height:100%;aspect-ratio:9/16;object-fit:contain}
+@media(max-width:640px){.obc-scope .obc-reel{grid-template-columns:1fr;gap:18px;padding:22px 15px}.obc-scope .obc-reel-player{max-width:min(100%,300px)}.obc-scope .obc-reel-copy p{font-size:15px}.obc-scope .obc-reel-copy small{font-size:12px}}

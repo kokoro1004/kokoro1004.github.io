@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Selected · 새해 인사</title>
+<link rel="stylesheet" href="../css/newyear.css"><link rel="stylesheet" href="../css/volume.css">
+</head>
+<body>
+<main class="newyear">
+ <p class="eyebrow">영상과 디자인을 만듭니다</p>
+ <h1>새해 복 많이 받으세요</h1>
+ <video id="music" playsinline preload="auto" poster="../assets/img/selected/newyear-poster.webp" src="../assets/img/selected/newyear.mp4"></video>
+ <div class="controls">
+  <button type="button" id="play">▶ 재생</button>
+  <button type="button" id="sound" aria-pressed="false" hidden>♪ 소리 켜기</button>
+  <label class="volume-control" for="volume"><span class="volume-icon" aria-hidden="true">♪</span><span class="volume-name">볼륨</span><input id="volume" type="range" min="0" max="100" step="1" value="35" aria-label="영상 볼륨"><span id="volumeValue" aria-hidden="true">35%</span></label>
+ </div>
+ <p id="status" role="status">새해 인사 영상</p>
+</main>
+<script src="volume.js"></script><script src="newyear.js"></script>
+</body></html>

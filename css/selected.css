@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@700&display=swap');
+/* Selected portfolio: common layout only. The approved styles.css is unchanged. */
+:root{--selected-stage-y:0px;--selected-stage-width:min(44vw,740px);--selected-stage-height:clamp(450px,41vw,670px);--selected-badge-y:clamp(80px,7vw,145px)}
+body{background:#090f1b;color:#fff}
+#mainNav{padding:18px 0;z-index:1000}
+.selected-nav{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.selected-brand{color:#fff;font-weight:750;letter-spacing:.06em;font-size:clamp(20px,2.3vw,34px);text-decoration:none}
+.selected-links{display:flex;align-items:center;gap:clamp(12px,2vw,30px)}
+.selected-links a,.selected-links button{border:0;background:transparent;color:white;text-decoration:none;font:inherit;font-weight:600;font-size:clamp(12px,1.2vw,17px);padding:7px 2px;cursor:pointer;white-space:nowrap}
+.selected-links a:hover,.selected-links button:hover,.selected-brand:hover{color:#ffc800}
+header.masthead{position:relative;isolation:isolate;overflow:hidden;display:flex;justify-content:center;align-items:center;min-height:100svh;padding:84px 0 24px;background-color:#090f1b;background-position:center center}
+.selected-stage{position:relative;width:var(--selected-stage-width);transform:translateY(var(--selected-stage-y));z-index:2;display:flex;flex-direction:column;align-items:center;gap:12px}
+#workFrame{width:100%;height:var(--selected-stage-height);display:block;border:0;background:transparent;position:relative}
+.selected-works{display:flex;flex-wrap:wrap;justify-content:center;gap:7px;max-width:100%;z-index:3}
+.selected-works button{font-size:12px;font-weight:650;color:#e5f6ff;background:#071223d9;border:1px solid #6dbbdf55;border-radius:8px;padding:7px 10px;cursor:pointer;white-space:nowrap}
+.selected-works button[aria-pressed=true]{background:#1a3d5c;border-color:#68d9ff;color:#fff;box-shadow:0 0 12px #32a2f04a}
+.channel-badge{position:absolute;top:var(--selected-badge-y);width:clamp(120px,17vw,260px);z-index:3;transition:filter .2s ease}
+.channel-badge img{width:100%;height:auto;display:block}
+.channel-badge:hover{filter:brightness(1.18)}
+.tiktok-badge{left:3.5%}.youtube-badge{right:3.5%}
+.selected-footer{display:flex;justify-content:center;align-items:center;gap:clamp(9px,2vw,28px);flex-wrap:wrap;background:#0b1420;color:#b0bdcf;font-size:12px;padding:16px 12px}
+.selected-footer a,.selected-footer button{color:#e9f3ff;font:inherit;text-decoration:none;border:0;background:transparent;cursor:pointer;padding:2px}
+#infoDialog{color:white;border:1px solid #69c7ff55;background:#101b2c;border-radius:15px;width:min(90vw,380px);padding:28px;box-shadow:0 15px 45px #0009}
+#infoDialog::backdrop{background:#0009}
+#infoDialog h2{font-size:26px}
+.dialog-close{float:right;border:0;color:white;background:transparent;font-size:24px;cursor:pointer}
+.dialog-contact{border:1px solid #8bcaff70;background:#24445f;color:white;border-radius:8px;padding:8px;cursor:pointer}
+#copyStatus{position:fixed;z-index:1100;bottom:45px;left:50%;transform:translateX(-50%);padding:10px 17px;background:#17364d;color:white;border:1px solid #68d9ff;border-radius:9px;white-space:nowrap}
+#copyStatus[hidden]{display:none}
+@media(min-width:768px){header.masthead{aspect-ratio:1900/1250}}
+@media(max-width:767px){
+ :root{--selected-stage-y:0px;--selected-stage-width:min(96vw,540px);--selected-stage-height:clamp(440px,62svh,570px)}
+ #mainNav{padding:9px 0}
+ header.masthead{aspect-ratio:auto;min-height:100svh;padding:130px 0 20px;background-size:cover}
+ .channel-badge{top:65px;width:min(34vw,172px)}
+ .tiktok-badge{left:4%}.youtube-badge{right:4%}
+ .selected-stage{gap:5px}.selected-works{gap:5px}
+ .selected-works button{font-size:11px;padding:6px 7px}
+}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+
+/* Desktop: keep work buttons clear of the fixed navigation and close to the work. */
+@media (min-width: 768px) {
+  .selected-stage {
+    position: absolute;
+    left: 50%;
+    top: max(100px, calc(50% - var(--selected-stage-height) / 2 - 125px));
+    transform: translateX(-50%);
+    gap: 6px;
+  }
+  .selected-works { position: relative; z-index: 5; }
+  #workFrame { margin-top: 0; z-index: 1; }
+  #workFrame[src$="newyear.html"], #workFrame[src$="winter.html"], #workFrame[src$="history.html"] {
+    width: min(100%, 560px);
+    height: clamp(400px, 34vw, 550px);
+  }
+}
+
+/* Selected logo — Orbitron Bold, SIL Open Font License 1.1. */
+.selected-brand{font-family:'Orbitron',system-ui,sans-serif;font-weight:700;letter-spacing:.025em}

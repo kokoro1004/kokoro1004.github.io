@@ -1,0 +1,21 @@
+/* Shared typography and credits for all three music visualizers. */
+:root{--music-font:system-ui,"Malgun Gothic","Apple SD Gothic Neo",sans-serif}
+html,body,main,button,input{font-family:var(--music-font)}
+main{text-align:center}
+main>h1{font-family:var(--music-font);font-size:clamp(24px,4vw,40px);font-weight:650;line-height:1.23;letter-spacing:.045em;color:#f7e7c5;text-align:center;margin:7px 0 14px}
+main>header,main>.eyebrow{font-family:var(--music-font);font-size:11px;line-height:1.4;font-weight:500;letter-spacing:.22em;color:#a7b8cf;text-align:center;margin:0 0 5px}
+.production-credit{box-sizing:border-box;display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:6px 10px;font-family:var(--music-font);font-weight:400;font-size:12px;line-height:1.6;color:#c4c4d1;text-align:right;margin:9px 0 8px}
+.production-credit strong{font-family:inherit;font-weight:650;font-size:12px;line-height:inherit;color:#ffdc9c}
+.production-credit span{font-family:inherit;font-weight:400;font-size:11px;line-height:inherit;color:#a7a9bb}
+@media(max-width:767px){main>h1{font-size:clamp(20px,5.6vw,28px);margin:7px 0 12px}.production-credit{justify-content:center;text-align:center;font-size:11px;gap:3px 7px}.production-credit strong{font-size:11px}.production-credit span{font-size:10px}}
+
+/* One shared responsive viewport, matching the approved London Golden Hour. */
+html,body{width:100%;max-width:100%;min-width:0;margin:0;box-sizing:border-box;overflow-x:hidden}
+body{display:block;min-height:0;padding:20px}
+main{display:block;width:100%;max-width:1050px;min-width:0;padding:0;margin:0 auto;text-align:center}
+main>h1{margin:6px 0 14px}
+main>.stage,main>.frame{display:block;width:100%;max-width:100%;min-width:0;border-radius:12px;margin:0 auto;box-sizing:border-box;overflow:hidden}
+main>.stage,.frame>figure{aspect-ratio:16/9;min-height:0;height:auto}
+main>.stage canvas,.frame>figure canvas{position:absolute;inset:0;width:100%;height:100%;max-width:100%;display:block}
+main>#controls,main>.controls{width:100%;max-width:100%;margin:12px auto 0}
+@media(max-width:767px){body{padding:10px}main{padding:0;width:100%;max-width:1050px}main>.stage,main>.frame{border-radius:8px}main>.stage,.frame>figure{aspect-ratio:16/9;min-height:0;height:auto}main>h1{margin:6px 0 14px}}
