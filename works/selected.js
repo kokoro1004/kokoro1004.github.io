@@ -6,8 +6,10 @@ const works = [
  {id:"04",name:"기억 속의 미소",src:"works/history.html",y:0}
 ];
 const frame=document.getElementById('workFrame'),list=document.getElementById('workList');
+const workStorageKey='selected-main-work';
 const choose=(i)=>{
  const work=works[i];if(!work)return;
+ try{sessionStorage.setItem(workStorageKey,work.id)}catch(e){}
  if(frame.getAttribute('src')!==work.src){frame.src=work.src;frame.title=work.name;}
  frame.style.transform='translateY('+work.y+'px)';
  [...list.children].forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));
@@ -15,7 +17,9 @@ const choose=(i)=>{
 works.forEach((work,i)=>{
  const button=document.createElement('button');button.type='button';button.textContent=work.id+' '+work.name;button.dataset.umamiEvent=['main-01-newyear-select','main-02-christmas-select','main-03-winter-select','main-04-memory-select'][i];button.addEventListener('click',()=>choose(i));list.appendChild(button);
 });
-choose(0);
+let initialWork=0;
+try{const saved=sessionStorage.getItem(workStorageKey);const found=works.findIndex(work=>work.id===saved);if(found>=0)initialWork=found}catch(e){}
+choose(initialWork);
 const dialog=document.getElementById('infoDialog');document.getElementById('infoButton').onclick=()=>dialog.showModal();
 dialog.querySelector('.dialog-close').onclick=()=>dialog.close();
 let timer;
