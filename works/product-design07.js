@@ -1,0 +1,4 @@
+document.documentElement.classList.add('js');
+const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target)}}),{threshold:.15});document.querySelectorAll('.reveal').forEach(e=>io.observe(e));
+const visual=document.querySelector('.visual');window.addEventListener('scroll',()=>{const y=Math.min(window.scrollY,window.innerHeight);visual.style.setProperty('--shift',y*.16+'px');visual.style.setProperty('--angle',(-12+y*.035)+'deg')},{passive:true});
+const finish=document.querySelector('.finish');document.querySelectorAll('.swatches button').forEach(button=>button.addEventListener('click',()=>{document.querySelectorAll('.swatches button').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));finish.classList.toggle('sand',button.dataset.theme==='sand');document.getElementById('color-label').textContent=button.dataset.theme.toUpperCase()}));
